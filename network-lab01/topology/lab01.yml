@@ -1,0 +1,17 @@
+---
+# We are basing this on the topology documentation example: http://containerlab.dev/lab-examples/two-srls/
+name: lab01
+
+topology:
+  nodes:
+    rt1:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux
+      startup-config: rt1.cfg
+    rt2:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux
+      startup-config: rt2.cfg
+
+  links:
+    - endpoints: ["rt1:e1-1", "rt2:e1-1"]

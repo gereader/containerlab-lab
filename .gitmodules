@@ -1,0 +1,4 @@
+[submodule "network-lab01/netbox-docker"]
+	path = network-lab01/netbox-docker
+	url = https://github.com/netbox-community/netbox-docker.git
+	branch = release
